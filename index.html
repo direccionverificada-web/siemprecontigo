@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siempre Contigo — Asistente fijo con fiabilidad garantizada en tu pueblo</title>
+  <meta name="description" content="Siempre Contigo: asistencia cotidiana con un asistente fijo y un compromiso de fiabilidad (SLA) en pueblos pequeños. Recados, acompañamientos y gestiones sin estrés." />
+
+  <!-- TailwindCSS CDN (requisito) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#0B1220",
+            mist: "#F3F6FB",
+            brand: {
+              50: "#EEF2FF",
+              100: "#E0E7FF",
+              200: "#C7D2FE",
+              300: "#A5B4FC",
+              400: "#818CF8",
+              500: "#6366F1",
+              600: "#4F46E5",
+              700: "#4338CA",
+              800: "#3730A3",
+              900: "#312E81"
+            }
+          },
+          boxShadow: {
+            soft: "0 10px 30px rgba(2, 6, 23, 0.12)"
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+
+<body class="bg-white text-slate-900 antialiased">
+
+  <!-- Top bar -->
+  <div class="bg-ink text-white">
+    <div class="mx-auto max-w-7xl px-4 py-2 text-sm flex flex-col sm:flex-row gap-2 sm:items-center sm:justify-between">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+        <span><strong>Siempre Contigo</strong> — Fiabilidad humana en pueblos pequeños.</span>
+      </div>
+      <a href="#contacto" class="underline underline-offset-2 hover:opacity-90">Contacto</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/85 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="h-10 w-10 rounded-2xl bg-brand-600 text-white grid place-items-center shadow-soft">
+          <span class="font-bold">SC</span>
+        </div>
+        <div class="leading-tight">
+          <p class="font-semibold">Siempre Contigo</p>
+          <p class="text-xs text-slate-500">Asistente fijo + SLA de fiabilidad</p>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a class="hover:text-brand-700" href="#como">Cómo funciona</a>
+        <a class="hover:text-brand-700" href="#servicios">Servicios</a>
+        <a class="hover:text-brand-700" href="#confianza">Confianza</a>
+        <a class="hover:text-brand-700" href="#paraquien">Para quién</a>
+        <a class="hover:text-brand-700" href="#faq">FAQ</a>
+      </nav>
+
+      <a href="#contacto" class="inline-flex items-center justify-center rounded-xl bg-brand-600 px-4 py-2 text-white text-sm font-semibold shadow-soft hover:bg-brand-700 transition">
+        Escríbenos
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <!-- hero background (imagen 1) -->
+    <div class="absolute inset-0">
+      <img
+        src="https://images.pexels.com/photos/3791666/pexels-photo-3791666.jpeg"
+        alt="Acompañamiento cercano"
+        class="h-full w-full object-cover"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/70 to-ink/20"></div>
+      <div class="absolute -top-24 -right-24 h-72 w-72 rounded-full bg-brand-500/25 blur-3xl"></div>
+      <div class="absolute -bottom-28 -left-24 h-72 w-72 rounded-full bg-emerald-400/20 blur-3xl"></div>
+    </div>
+
+    <div class="relative mx-auto max-w-7xl px-4 py-16 sm:py-20 lg:py-24">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div class="text-white">
+          <div class="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs sm:text-sm border border-white/15">
+            <span class="inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+            <span>Pueblos pequeños • Continuidad • Horarios garantizados (SLA)</span>
+          </div>
+
+          <h1 class="mt-5 text-4xl sm:text-5xl font-extrabold tracking-tight">
+            Deja de depender de favores.
+            <span class="text-brand-200">Recupera el control</span> de tu día a día.
+          </h1>
+
+          <p class="mt-5 text-lg text-white/90 max-w-xl">
+            <strong>Siempre Contigo</strong> es un servicio local para personas que no pueden valerse por sí mismas en ciertos momentos.
+            Un <strong>asistente fijo</strong> y un <strong>compromiso de fiabilidad</strong> para recados, acompañamientos y gestiones.
+          </p>
+
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <a href="#contacto" class="inline-flex items-center justify-center rounded-xl bg-brand-600 px-6 py-3 font-semibold shadow-soft hover:bg-brand-700 transition">
+              Contacto por email
+            </a>
+            <a href="#como" class="inline-flex items-center justify-center rounded-xl bg-white/10 px-6 py-3 font-semibold border border-white/20 hover:bg-white/15 transition">
+              Ver cómo funciona
+            </a>
+          </div>
+
+          <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="rounded-2xl bg-white/10 border border-white/15 p-4">
+              <p class="text-sm font-semibold">Asistente fijo</p>
+              <p class="mt-1 text-sm text-white/80">Continuidad real (cuando sea posible).</p>
+            </div>
+            <div class="rounded-2xl bg-white/10 border border-white/15 p-4">
+              <p class="text-sm font-semibold">SLA de fiabilidad</p>
+              <p class="mt-1 text-sm text-white/80">Horarios y respuesta acordados.</p>
+            </div>
+            <div class="rounded-2xl bg-white/10 border border-white/15 p-4">
+              <p class="text-sm font-semibold">Dignidad y privacidad</p>
+              <p class="mt-1 text-sm text-white/80">Servicio profesional y cercano.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero card (imagen 2 dentro) -->
+        <div class="lg:justify-self-end">
+          <div class="rounded-3xl bg-white shadow-soft border border-slate-200 overflow-hidden">
+            <div class="p-6 sm:p-8">
+              <h2 class="text-xl font-bold">Lo que resolvemos</h2>
+              <p class="mt-2 text-slate-600">
+                No es “un recado”. Es acabar con la incertidumbre, la ansiedad y la sensación de indefensión.
+                Con una persona fiable a la que recurrir.
+              </p>
+
+              <div class="mt-6 space-y-3">
+                <div class="flex gap-3">
+                  <span class="mt-1 inline-flex h-6 w-6 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-100">✓</span>
+                  <p class="text-slate-700"><strong>Recados</strong>: compra, farmacia, paquetes, devoluciones.</p>
+                </div>
+                <div class="flex gap-3">
+                  <span class="mt-1 inline-flex h-6 w-6 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-100">✓</span>
+                  <p class="text-slate-700"><strong>Acompañamiento</strong>: CAP, ayuntamiento, banco, peluquería.</p>
+                </div>
+                <div class="flex gap-3">
+                  <span class="mt-1 inline-flex h-6 w-6 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-100">✓</span>
+                  <p class="text-slate-700"><strong>Gestiones</strong>: preparar documentos, plazos, checklist.</p>
+                </div>
+                <div class="flex gap-3">
+                  <span class="mt-1 inline-flex h-6 w-6 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-100">✓</span>
+                  <p class="text-slate-700"><strong>Planificación</strong>: coordinación de citas y transporte.</p>
+                </div>
+              </div>
+
+              <div class="mt-7 rounded-2xl bg-mist p-4 border border-slate-200">
+                <p class="text-sm text-slate-700">
+                  <strong>Contacto:</strong>
+                  <a class="text-brand-700 underline underline-offset-2" href="mailto:direccion.verificada@gmail.com">direccion.verificada@gmail.com</a><br>
+                  <span class="text-slate-500">Dinos tu municipio y qué necesitas. Respondemos con un plan simple.</span>
+                </p>
+              </div>
+            </div>
+
+            <div class="border-t border-slate-200">
+              <img
+                src="https://images.pexels.com/photos/7551592/pexels-photo-7551592.jpeg"
+                alt="Manos de apoyo y confianza"
+                class="h-56 w-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: Problema (imagen 4) -->
+  <section class="bg-mist border-y border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 py-14">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-3xl font-extrabold tracking-tight">En los pueblos pequeños, el problema se agrava</h2>
+          <p class="mt-4 text-slate-600">
+            Cuando no hay oferta profesional cerca, todo depende de familiares, vecinos o “cuando se pueda”.
+            Eso genera ansiedad, pérdida de autonomía y sensación de indefensión.
+          </p>
+          <div class="mt-6 grid sm:grid-cols-2 gap-4">
+            <div class="rounded-2xl bg-white border border-slate-200 p-5 shadow-sm">
+              <p class="font-semibold">Incertidumbre constante</p>
+              <p class="mt-1 text-sm text-slate-600">“Ya veremos”, “cuando pueda”… y la vida no espera.</p>
+            </div>
+            <div class="rounded-2xl bg-white border border-slate-200 p-5 shadow-sm">
+              <p class="font-semibold">Burocracia y colas</p>
+              <p class="mt-1 text-sm text-slate-600">Trámites presenciales que destruyen físicamente.</p>
+            </div>
+            <div class="rounded-2xl bg-white border border-slate-200 p-5 shadow-sm">
+              <p class="font-semibold">Brecha digital</p>
+              <p class="mt-1 text-sm text-slate-600">No todo el mundo puede resolverlo por internet.</p>
+            </div>
+            <div class="rounded-2xl bg-white border border-slate-200 p-5 shadow-sm">
+              <p class="font-semibold">Miedo y privacidad</p>
+              <p class="mt-1 text-sm text-slate-600">Estafas, documentos sensibles, vergüenza de pedir ayuda.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="rounded-3xl overflow-hidden shadow-soft border border-slate-200 bg-white">
+            <img
+              src="https://images.pexels.com/photos/3768114/pexels-photo-3768114.jpeg"
+              alt="Acompañamiento humano"
+              class="h-96 w-full object-cover"
+            />
+          </div>
+          <div class="absolute -bottom-6 -left-6 hidden lg:block h-24 w-24 rounded-3xl bg-brand-600/15 blur-xl"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: Cómo funciona -->
+  <section id="como" class="py-16 sm:py-20">
+    <div class="mx-auto max-w-7xl px-4">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-extrabold tracking-tight">Cómo funciona (prototipo simple)</h2>
+        <p class="mt-4 text-slate-600">Sin formularios. Sin apps complicadas. Con pasos claros y medibles.</p>
+      </div>
+
+      <div class="mt-10 grid lg:grid-cols-4 gap-6">
+        <div class="rounded-3xl border border-slate-200 p-6 shadow-sm hover:shadow-soft transition bg-white">
+          <div class="h-10 w-10 rounded-2xl bg-brand-50 text-brand-700 grid place-items-center border border-brand-100 font-bold">1</div>
+          <h3 class="mt-4 font-bold text-lg">Email</h3>
+          <p class="mt-2 text-slate-600 text-sm">Escribe a <strong>direccion.verificada@gmail.com</strong> con tu municipio y necesidad.</p>
+        </div>
+        <div class="rounded-3xl border border-slate-200 p-6 shadow-sm hover:shadow-soft transition bg-white">
+          <div class="h-10 w-10 rounded-2xl bg-brand-50 text-brand-700 grid place-items-center border border-brand-100 font-bold">2</div>
+          <h3 class="mt-4 font-bold text-lg">Plan y SLA</h3>
+          <p class="mt-2 text-slate-600 text-sm">Acordamos frecuencia, horarios y tiempo de respuesta (SLA).</p>
+        </div>
+        <div class="rounded-3xl border border-slate-200 p-6 shadow-sm hover:shadow-soft transition bg-white">
+          <div class="h-10 w-10 rounded-2xl bg-brand-50 text-brand-700 grid place-items-center border border-brand-100 font-bold">3</div>
+          <h3 class="mt-4 font-bold text-lg">Asistente fijo</h3>
+          <p class="mt-2 text-slate-600 text-sm">Asignación prioritaria de la misma persona (continuidad).</p>
+        </div>
+        <div class="rounded-3xl border border-slate-200 p-6 shadow-sm hover:shadow-soft transition bg-white">
+          <div class="h-10 w-10 rounded-2xl bg-brand-50 text-brand-700 grid place-items-center border border-brand-100 font-bold">4</div>
+          <h3 class="mt-4 font-bold text-lg">Ejecución y control</h3>
+          <p class="mt-2 text-slate-600 text-sm">Servicio cumplido + registro simple. Si falla, plan de sustitución.</p>
+        </div>
+      </div>
+
+      <div class="mt-10 rounded-3xl border border-slate-200 bg-mist p-6">
+        <p class="text-sm text-slate-700">
+          <strong>Nota:</strong> Este prototipo está diseñado para validar rápido con el target. La tecnología es mínima;
+          lo importante es la <strong>fiabilidad</strong> y la <strong>continuidad</strong>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: Servicios (imagen 3) -->
+  <section id="servicios" class="py-16 sm:py-20 bg-mist border-y border-slate-200">
+    <div class="mx-auto max-w-7xl px-4">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-3xl font-extrabold tracking-tight">Servicios para el día a día</h2>
+          <p class="mt-4 text-slate-600">
+            Diseñado para lo que realmente bloquea: recados, acompañamientos y gestiones que exigen presencia.
+          </p>
+
+          <div class="mt-8 grid sm:grid-cols-2 gap-4">
+            <div class="rounded-3xl bg-white border border-slate-200 p-5 shadow-sm">
+              <p class="font-semibold">Recados</p>
+              <p class="mt-2 text-sm text-slate-600">Compra, farmacia, paquetes, devoluciones, recogidas.</p>
+            </div>
+            <div class="rounded-3xl bg-white border border-slate-200 p-5 shadow-sm">
+              <p class="font-semibold">Acompañamiento</p>
+              <p class="mt-2 text-sm text-slate-600">CAP, ayuntamiento, banco, peluquería, notaría/registro.</p>
+            </div>
+            <div class="rounded-3xl bg-white border border-slate-200 p-5 shadow-sm">
+              <p class="font-semibold">Gestiones con preparación</p>
+              <p class="mt-2 text-sm text-slate-600">Checklist, documentación, plazos y seguimiento.</p>
+            </div>
+            <div class="rounded-3xl bg-white border border-slate-200 p-5 shadow-sm">
+              <p class="font-semibold">Planificación</p>
+              <p class="mt-2 text-sm text-slate-600">Citas, transporte, organización semanal y recordatorios.</p>
+            </div>
+          </div>
+
+          <div class="mt-8 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+            <p class="text-sm text-slate-700">
+              <strong>Importante:</strong> No realizamos actos sanitarios (curas, medicación clínica). Si necesitas apoyo sanitario,
+              te orientamos para coordinarlo con un proveedor especializado.
+            </p>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="rounded-3xl overflow-hidden shadow-soft border border-slate-200 bg-white">
+            <img
+              src="https://images.pexels.com/photos/7551646/pexels-photo-7551646.jpeg"
+              alt="Apoyo práctico"
+              class="h-96 w-full object-cover"
+            />
+            <div class="p-6 sm:p-8">
+              <h3 class="text-xl font-bold">Ejemplos típicos</h3>
+              <ul class="mt-4 space-y-3 text-slate-700">
+                <li class="flex gap-3"><span class="text-brand-700">•</span> Subir la compra y ayudarte a guardarla.</li>
+                <li class="flex gap-3"><span class="text-brand-700">•</span> Acompañarte a Correos o banco.</li>
+                <li class="flex gap-3"><span class="text-brand-700">•</span> Preparar papeles antes de ir al ayuntamiento.</li>
+                <li class="flex gap-3"><span class="text-brand-700">•</span> Recoger medicamentos y recetas.</li>
+                <li class="flex gap-3"><span class="text-brand-700">•</span> Coordinar 2 gestiones en una mañana (si tú no puedes).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="absolute -top-8 -right-8 hidden lg:block h-28 w-28 rounded-full bg-emerald-400/15 blur-2xl"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: Confianza + SLA -->
+  <section id="confianza" class="py-16 sm:py-20">
+    <div class="mx-auto max-w-7xl px-4">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-extrabold tracking-tight">Confianza diseñada (no prometida)</h2>
+        <p class="mt-4 text-slate-600">La confianza y la privacidad son el “producto”. La logística es la consecuencia.</p>
+      </div>
+
+      <div class="mt-10 grid lg:grid-cols-3 gap-6">
+        <div class="rounded-3xl border border-slate-200 p-6 bg-white shadow-sm hover:shadow-soft transition">
+          <h3 class="font-bold text-lg">Asistente verificado</h3>
+          <p class="mt-2 text-slate-600 text-sm">Identidad + referencias. Protocolos de visita y comportamiento profesional.</p>
+        </div>
+        <div class="rounded-3xl border border-slate-200 p-6 bg-white shadow-sm hover:shadow-soft transition">
+          <h3 class="font-bold text-lg">SLA de fiabilidad</h3>
+          <p class="mt-2 text-slate-600 text-sm">Horarios pactados, respuesta dentro del plazo y plan de sustitución.</p>
+        </div>
+        <div class="rounded-3xl border border-slate-200 p-6 bg-white shadow-sm hover:shadow-soft transition">
+          <h3 class="font-bold text-lg">Privacidad operativa</h3>
+          <p class="mt-2 text-slate-600 text-sm">Documentos sensibles: mínimo acceso necesario, discreción y consentimiento.</p>
+        </div>
+        <div class="rounded-3xl border border-slate-200 p-6 bg-white shadow-sm hover:shadow-soft transition">
+          <h3 class="font-bold text-lg">Transparencia en costes</h3>
+          <p class="mt-2 text-slate-600 text-sm">Precios claros (sin “extras” por cada cosa).</p>
+        </div>
+        <div class="rounded-3xl border border-slate-200 p-6 bg-white shadow-sm hover:shadow-soft transition">
+          <h3 class="font-bold text-lg">Trato digno</h3>
+          <p class="mt-2 text-slate-600 text-sm">Sin juicio, con respeto. “No soy un paquete: soy una persona”.</p>
+        </div>
+        <div class="rounded-3xl border border-slate-200 p-6 bg-white shadow-sm hover:shadow-soft transition">
+          <h3 class="font-bold text-lg">Hiperlocal</h3>
+          <p class="mt-2 text-slate-600 text-sm">Conocimiento del municipio: comercios, CAP, ayuntamiento, rutas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: Para quién -->
+  <section id="paraquien" class="py-16 sm:py-20 bg-ink text-white">
+    <div class="mx-auto max-w-7xl px-4">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-3xl font-extrabold tracking-tight">¿Para quién es Siempre Contigo?</h2>
+          <p class="mt-4 text-white/85">
+            Para personas que se sienten indefensas porque no tienen a quién recurrir.
+            Para familias que viven lejos. Y para municipios donde hoy la solución real es “favores”.
+          </p>
+
+          <div class="mt-8 space-y-4">
+            <div class="rounded-3xl bg-white/10 border border-white/15 p-5">
+              <p class="font-semibold">Personas mayores solas</p>
+              <p class="mt-1 text-sm text-white/80">Recados, acompañamiento y seguridad cotidiana.</p>
+            </div>
+            <div class="rounded-3xl bg-white/10 border border-white/15 p-5">
+              <p class="font-semibold">Personas con discapacidad</p>
+              <p class="mt-1 text-sm text-white/80">Accesibilidad, trámites y apoyo constante.</p>
+            </div>
+            <div class="rounded-3xl bg-white/10 border border-white/15 p-5">
+              <p class="font-semibold">Personas de baja o post-operatorio</p>
+              <p class="mt-1 text-sm text-white/80">Delegar recados y gestiones para recuperarse.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-3xl overflow-hidden border border-white/15 shadow-soft bg-white/5">
+          <img
+            src="https://images.pexels.com/photos/7551592/pexels-photo-7551592.jpeg"
+            alt="Confianza y acompañamiento"
+            class="h-72 w-full object-cover"
+          />
+          <div class="p-6 sm:p-8">
+            <h3 class="text-xl font-bold">Una frase que lo resume</h3>
+            <p class="mt-3 text-white/85">“No quiero depender de cuando puedan. Quiero horarios, compromiso y una persona de confianza.”</p>
+            <div class="mt-6">
+              <a href="#contacto" class="inline-flex items-center justify-center rounded-xl bg-brand-600 px-6 py-3 font-semibold hover:bg-brand-700 transition shadow-soft">Escribir ahora</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: FAQ -->
+  <section id="faq" class="py-16 sm:py-20">
+    <div class="mx-auto max-w-7xl px-4">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-extrabold tracking-tight">Preguntas frecuentes</h2>
+        <p class="mt-4 text-slate-600">Respuestas claras, sin letra pequeña.</p>
+      </div>
+
+      <div class="mt-10 grid lg:grid-cols-2 gap-6">
+        <details class="group rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">
+            ¿Esto es un servicio sanitario?
+            <span class="ml-4 text-slate-400 group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600">
+            No. Hacemos asistencia cotidiana (recados, acompañamiento, gestiones y planificación). Si necesitas atención sanitaria,
+            te orientamos para coordinarlo con profesionales acreditados.
+          </p>
+        </details>
+
+        <details class="group rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">
+            ¿Qué es el SLA de fiabilidad?
+            <span class="ml-4 text-slate-400 group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600">
+            Es un compromiso de servicio: horarios pactados, tiempos de respuesta y un plan de sustitución si surge una incidencia.
+            Reduce la incertidumbre y evita depender de “ya veremos”.
+          </p>
+        </details>
+
+        <details class="group rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">
+            ¿Cómo garantizáis la confianza?
+            <span class="ml-4 text-slate-400 group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600">
+            Priorizamos asistente fijo, verificación, protocolos de visita y reglas de privacidad para documentos sensibles.
+          </p>
+        </details>
+
+        <details class="group rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">
+            ¿Cómo se solicita el servicio?
+            <span class="ml-4 text-slate-400 group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600">
+            Por email. En el piloto, mantenemos un canal simple para que funcione también con poca afinidad digital.
+          </p>
+        </details>
+
+        <details class="group rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">
+            ¿Operáis en mi municipio?
+            <span class="ml-4 text-slate-400 group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600">
+            Priorizamos pueblos pequeños de la periferia. Escríbenos tu municipio y te confirmamos disponibilidad.
+          </p>
+        </details>
+
+        <details class="group rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">
+            ¿Cuánto cuesta?
+            <span class="ml-4 text-slate-400 group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600">
+            En el prototipo definimos un plan mínimo viable por email. Siempre con costes transparentes y sin extras sorpresa.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: Contacto (sin formulario) -->
+  <section id="contacto" class="py-16 sm:py-20 bg-mist border-t border-slate-200">
+    <div class="mx-auto max-w-7xl px-4">
+      <div class="rounded-3xl bg-white border border-slate-200 shadow-soft overflow-hidden">
+        <div class="grid lg:grid-cols-2">
+          <div class="p-8 sm:p-10">
+            <h2 class="text-3xl font-extrabold tracking-tight">Contacto directo</h2>
+            <p class="mt-4 text-slate-600">Sin formularios. Escríbenos y te respondemos con un plan simple.</p>
+
+            <div class="mt-6 rounded-2xl bg-ink text-white p-5">
+              <p class="text-sm text-white/80">Email</p>
+              <a class="text-xl font-bold underline underline-offset-4 hover:text-brand-200" href="mailto:direccion.verificada@gmail.com">
+                direccion.verificada@gmail.com
+              </a>
+              <p class="mt-3 text-sm text-white/80">
+                Incluye: <strong>municipio</strong>, <strong>tipo de ayuda</strong> (recados / acompañamiento / gestiones / planificación)
+                y <strong>frecuencia</strong> (puntual / semanal).
+              </p>
+            </div>
+
+            <div class="mt-6 grid sm:grid-cols-2 gap-4">
+              <div class="rounded-2xl border border-slate-200 p-5">
+                <p class="font-semibold">Respuesta clara</p>
+                <p class="mt-1 text-sm text-slate-600">Te confirmamos zona y el plan mínimo viable.</p>
+              </div>
+              <div class="rounded-2xl border border-slate-200 p-5">
+                <p class="font-semibold">Sin compromiso</p>
+                <p class="mt-1 text-sm text-slate-600">Primero entendemos tu caso y necesidades reales.</p>
+              </div>
+            </div>
+
+            <p class="mt-6 text-xs text-slate-500">
+              Nota: Esta landing presenta un prototipo de servicio. La disponibilidad puede variar por municipio.
+            </p>
+          </div>
+
+          <div class="relative">
+            <img
+              src="https://images.pexels.com/photos/29372741/pexels-photo-29372741.jpeg"
+              alt="Acompañamiento y apoyo"
+              class="h-full w-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink/65 via-ink/25 to-transparent"></div>
+            <div class="absolute bottom-0 p-8 sm:p-10 text-white">
+              <p class="text-sm text-white/80">Siempre Contigo</p>
+              <p class="mt-1 text-2xl font-extrabold">Fiabilidad humana, en tu pueblo.</p>
+              <p class="mt-2 text-white/85 max-w-md">Menos ansiedad. Menos favores. Más control sobre tu vida cotidiana.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 py-10">
+      <div class="flex flex-col md:flex-row gap-6 md:items-center md:justify-between">
+        <div class="flex items-center gap-3">
+          <div class="h-10 w-10 rounded-2xl bg-brand-600 text-white grid place-items-center shadow-soft">
+            <span class="font-bold">SC</span>
+          </div>
+          <div>
+            <p class="font-semibold">Siempre Contigo</p>
+            <p class="text-sm text-slate-500">Asistente fijo + SLA de fiabilidad en pueblos pequeños.</p>
+          </div>
+        </div>
+
+        <div class="text-sm text-slate-600">
+          <p><strong>Contacto:</strong> <a class="text-brand-700 underline underline-offset-2" href="mailto:direccion.verificada@gmail.com">direccion.verificada@gmail.com</a></p>
+          <p class="mt-1 text-xs text-slate-500">© <span id="year"></span> Siempre Contigo. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
